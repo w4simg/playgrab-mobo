@@ -4,7 +4,7 @@
 
 `playgrab` is a native Android application that lets you download, trim, convert, and play videos, shorts, playlists, clips, images, and audio from YouTube, TikTok, Instagram, Pinterest, Twitter/X, Facebook, Twitch, and 1000+ supported sites — right on your phone.
 
-![Version](https://img.shields.io/badge/Version-v1.4.1-blue?style=for-the-badge&logo=github)
+![Version](https://img.shields.io/badge/Version-v1.4.2-blue?style=for-the-badge&logo=github)
 ![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Player](https://img.shields.io/badge/Player-Media3%20ExoPlayer-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
@@ -17,11 +17,11 @@ Choose the APK matching your device architecture from [GitHub Releases](../../re
 
 | APK File | Target Architecture | Recommended For |
 |---|---|---|
-| ⚡ **`playgrab-v1.4.1-arm64-v8a-release.apk`** (~54.8 MB) | 64-bit ARM (`arm64-v8a`) | **Most Users** — nearly all modern Android phones (Xiaomi, Samsung, Pixel, OnePlus, Realme, Vivo, etc.) |
-| 📱 **`playgrab-v1.4.1-armeabi-v7a-release.apk`** (~48.5 MB) | 32-bit ARM (`armeabi-v7a`) | Older or entry-level 32-bit Android devices |
-| 💻 **`playgrab-v1.4.1-x86_64-release.apk`** (~57.7 MB) | 64-bit x86 (`x86_64`) | Android Studio emulators, Chromebooks, and x86 tablets |
+| ⚡ **`playgrab-v1.4.2-arm64-v8a-release.apk`** (~54.9 MB) | 64-bit ARM (`arm64-v8a`) | **Most Users** — nearly all modern Android phones (Xiaomi, Samsung, Pixel, OnePlus, Realme, Vivo, etc.) |
+| 📱 **`playgrab-v1.4.2-armeabi-v7a-release.apk`** (~48.5 MB) | 32-bit ARM (`armeabi-v7a`) | Older or entry-level 32-bit Android devices |
+| 💻 **`playgrab-v1.4.2-x86_64-release.apk`** (~57.7 MB) | 64-bit x86 (`x86_64`) | Android Studio emulators, Chromebooks, and x86 tablets |
 
-> **Note**: If you see *"App not installed"* or a conflict with an older build, uninstall the previous version first and install `playgrab-v1.4.1-arm64-v8a-release.apk`.
+> **Note**: If you see *"App not installed"* or a conflict with an older build, uninstall the previous version first and install `playgrab-v1.4.2-arm64-v8a-release.apk`.
 
 ---
 
@@ -41,7 +41,7 @@ Choose the APK matching your device architecture from [GitHub Releases](../../re
 
 ## 🚀 Quick Start
 
-1. Download **`playgrab-v1.4.1-arm64-v8a-release.apk`** from [Releases](../../releases/latest) and install it on your Android device.
+1. Download **`playgrab-v1.4.2-arm64-v8a-release.apk`** from [Releases](../../releases/latest) and install it on your Android device.
 2. Open **playgrab** and grant notification/storage access when prompted.
 3. Paste any video, playlist, short, or Pinterest pin link (or share directly from another app to **playgrab**).
 4. Tap **Fetch Media** $\rightarrow$ choose Video/Music, quality/codec, and optional clip trim range.
